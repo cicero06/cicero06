@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://huseyindeniz.me/"><img src="https://img.shields.io/badge/Portfolio-huseyindeniz.me-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/huseyindeniz-201885170"><img src="https://img.shields.io/badge/LinkedIn-Hüseyin%20Deniz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://scholar.google.com/citations?hl=en&user=vssUqqEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="mailto:huseyinn.dnz@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://huseyindeniz.me/"><img src="https://img.shields.io/badge/Portfolio-huseyindeniz.me-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/huseyindeniz-201885170"><img src="https://img.shields.io/badge/LinkedIn-Hüseyin%20Deniz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://scholar.google.com/citations?hl=en&user=vssUqqEAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>&nbsp;
+  <a href="mailto:huseyinn.dnz@gmail.com"><img src="https://img.shields.io/badge/Email-huseyinn.dnz%40gmail.com-059669?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
@@ -38,9 +38,21 @@
 ### Core Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,threejs,nestjs,nodejs,dotnet,cs,python,mongodb,firebase,arduino,docker,git&perline=8&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,threejs,nestjs,nodejs,dotnet,cs,python,mongodb,firebase,arduino,docker,git&perline=8&theme=light">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,threejs,nestjs,nodejs,dotnet,cs,python,mongodb,firebase,arduino,docker,git&perline=8&theme=dark" alt="Core Tech Stack" />
-  </picture>
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/Leaflet-0F172A?style=flat-square&logo=leaflet&logoColor=199900" alt="Leaflet"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NestJS-0F172A?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS"/>
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/.NET%20%2F%20C%23-0F172A?style=flat-square&logo=dotnet&logoColor=512BD4" alt=".NET / C#"/>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Arduino-0F172A?style=flat-square&logo=arduino&logoColor=00878F" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
 </p>
