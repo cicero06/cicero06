@@ -72,17 +72,17 @@
 
     <!-- Domain Pills -->
     <g transform="translate(0, 128)">
-      <rect x="0" y="0" width="144" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-      <circle cx="16" cy="15" r="3.5" fill="#38BDF8"/>
-      <text x="28" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">NestJS · React · .NET</text>
+      <rect x="0" y="0" width="172" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="15" r="3.5" fill="#38BDF8"/>
+      <text x="30" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">NestJS · React · .NET</text>
 
-      <rect x="156" y="0" width="142" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-      <circle cx="172" cy="15" r="3.5" fill="#F59E0B"/>
-      <text x="184" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">IoT &amp; Digital Twins</text>
+      <rect x="184" y="0" width="162" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="202" cy="15" r="3.5" fill="#F59E0B"/>
+      <text x="214" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">IoT &amp; Digital Twins</text>
 
-      <rect x="310" y="0" width="166" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-      <circle cx="326" cy="15" r="3.5" fill="#10B981"/>
-      <text x="338" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python · Sentinel-2</text>
+      <rect x="358" y="0" width="162" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="376" cy="15" r="3.5" fill="#10B981"/>
+      <text x="388" y="19.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python · Sentinel-2</text>
     </g>
   </g>
 </svg>
